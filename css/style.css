@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Jost", sans-serif;
+}
+ol,ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+
+.container{
+    width: 1320px;
+    margin: 0 auto;
+}
+
+
+
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+.menu {
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+.menu ul{
+      display: flex;
+    align-items: center;
+    gap: 32px; 
+    
+}
+.menu ul li a{
+    font-weight: 400;
+    font-size: 16px;
+line-height: 27px;
+color: black;
+}
+
+.headerBtn button{
+    border: none;
+    background-color: #FF6B00;
+    color: #FFFFFF;
+     font-weight: 500;
+    font-size: 21px;
+line-height: 20px;
+padding: 15px 32px;
+border-radius: 6px;
+    border:2px solid #FF6B00;
+}
+.headerBtn button:hover{
+    background-color: transparent;
+
+    color: #FF6B00;
+    transition: all linear .3s;
+}
+#bannerpart{
+    background: linear-gradient(
+    90deg,
+    rgba(255, 195, 152, 0.2) 27%,
+    rgba(255, 234, 190, 0.3) 100%
+);
+padding: 5px;
+justify-content: space-between;
+
+}
+.bannerContent{
+    display: flex;
+   margin: 0 auto;
+ 
+}
+.bannerLeft{
+       margin-top: 192px;
+}
+.icon p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+}
+.bannerLeft h1{
+    font-weight: 700;
+    font-size: 70px;
+    line-height: 95px;
+    width:678px ;
+    height: 190px;
+}
+.bannerLeft p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+    width:649px ;
+    height: 92px;
+}
+.bannerRight img{
+    margin-left: 58px;
+}
+
+.bannerBtn button{
+    border: none;
+    background-color: #FF6B00;
+    color: #FFFFFF;
+     font-weight: 500;
+    font-size: 21px;
+line-height: 20px;
+padding: 15px 32px;
+border-radius: 6px;
+    border:2px solid #FF6B00;
+    margin-top: 50px;
+}
+.bannerBtn button:hover{
+    background-color: transparent;
+
+    color: #FF6B00;
+    transition: all linear .3s;
+}
+#aboutPart{
+    padding: 100px;
+}
+
+h6{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+}
+.aboutRight h2{
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 57px;
+    width:392px ;
+    height: 115px;
+        margin-top: 10px;
+}
+.aboutRight p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    width:645px ;
+    height: 109px;
+    margin-top: 20px;
+}
+.aboutContent{
+    display: flex;
+}
+.aboutLeft{
+    display: flex;
+    gap: 112px;
+}
+.aboutRight{
+    margin-top: 80px;
+    margin-left: 112px;
+}
+.aboutOne{
+    display: flex;
+}
+.aboutIcon{
+    display: flex;
+    gap: 30px;
+    margin-top: 50px;
+}
+.about h5{
+   margin-left: 10px;
+   color: #FF6B00;
+}
+.about h4{
+   margin-left: 10px;
+   font-weight: 500;
+   font-size: 21px;
+   line-height: 20px;
+}
