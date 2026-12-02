@@ -15,7 +15,9 @@ a{
     margin: 0 auto;
 }
 
-
+#headerPart{
+    padding: 70px;
+}
 
 .content{
     display: flex;
@@ -64,7 +66,7 @@ border-radius: 6px;
     rgba(255, 195, 152, 0.2) 27%,
     rgba(255, 234, 190, 0.3) 100%
 );
-padding: 5px;
+
 justify-content: space-between;
 
 }
@@ -96,7 +98,8 @@ justify-content: space-between;
     height: 92px;
 }
 .bannerRight img{
-    margin-left: 58px;
+    margin-left: 50px;
+
 }
 
 .bannerBtn button{
@@ -170,4 +173,155 @@ h6{
    font-weight: 500;
    font-size: 21px;
    line-height: 20px;
+}
+.checkbox{
+    color: #101010;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+}
+.checkbox i{
+    color: #FF6B00;
+}
+.checkbox .top{
+    margin-bottom: 20px;
+}
+.checkbox .bottom{
+    margin-bottom: 50px;
+}
+.aboutBtn button{
+    border: none;
+    background-color: #FF6B00;
+    color: #FFFFFF;
+     font-weight: 500;
+    font-size: 21px;
+line-height: 20px;
+padding: 15px 32px;
+border-radius: 6px;
+    border:2px solid #FF6B00;
+    margin-top: 30px;
+}
+.aboutBtn button:hover{
+    background-color: transparent;
+
+    color: #FF6B00;
+    transition: all linear .3s;
+}
+
+
+#servicePart{
+    padding: 100px 0;
+}
+
+.serviceContent{
+    text-align: center;
+}
+.serviceContent h3{
+    width: 395px;
+    height: 58px;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 57px;
+       text-align: center;
+       margin: 0 auto;
+       margin-top: 10px;
+}
+.serviceContent P{
+   
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+}
+
+.serviceCard{
+    display: flex;
+    gap: 30px;
+}
+.card{
+   border: 1px solid #FF6B00; 
+   border-radius: 10px;
+padding: 40px 30px;
+   width: 25%;
+   margin: 50px 0;
+
+}
+
+
+.cards{
+   border: 1px solid #FF6B00; 
+   border-radius: 10px;
+padding: 40px 30px;
+   width: 25%;
+   margin: 50px 0;
+
+}
+.card p{
+      width: 252px;
+    height: 82px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+}
+
+.card h4{
+      width: 147px;
+    height: 32px;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 30px;
+}
+
+.cards h4{
+      width: 166px;
+    height: 32px;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 30px;
+}
+.cards p{
+      width: 252px;
+    height: 82px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+}
+.serviceCards{
+    display: flex;
+    gap: 30px;
+}
+.cardS{
+      border: 1px solid #FF6B00; 
+   border-radius: 10px;
+padding: 40px 30px;
+   width: 25%;
+   margin: 50px 0;
+}
+.cardS h4{
+    width: 232px;
+    height: 32px;
+     font-weight: 500;
+    font-size: 24px;
+    line-height: 30px;
+}
+.cardS p{
+      width: 252px;
+    height: 82px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+}
+.card:hover{
+   background-color: #FFF5EF;
+    transition: all linear .4s;
+   
+}
+.cardS:hover{
+     background-color: #FFF5EF;
+    transition: all linear .4s;
+   
+}
+.cards:hover{
+  background-color: #FFF5EF;
+    transition: all linear .4s;
+   
 }
