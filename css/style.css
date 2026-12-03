@@ -295,13 +295,16 @@ padding: 40px 30px;
 padding: 40px 30px;
    width: 25%;
    margin: 50px 0;
+   
 }
+
 .cardS h4{
     width: 232px;
     height: 32px;
      font-weight: 500;
     font-size: 24px;
     line-height: 30px;
+
 }
 .cardS p{
       width: 252px;
@@ -309,6 +312,7 @@ padding: 40px 30px;
     font-weight: 400;
     font-size: 16px;
     line-height: 27px;
+   
 }
 .card:hover{
    background-color: #FFF5EF;
@@ -325,3 +329,52 @@ padding: 40px 30px;
     transition: all linear .4s;
    
 }
+
+ /* Experience Part Done  */
+ #expPart{
+       background: linear-gradient(
+    90deg,
+    rgba(255, 195, 152, 0.2) 27%,
+    rgba(255, 234, 190, 0.3) 100%
+);
+ padding: 58px 0;
+ }
+.expContent{
+    text-align: center;
+}
+.expContent h4{
+    width: 598px;
+    height: 58px;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 57px;
+       text-align: center;
+       margin: 0 auto;
+       margin-top: 10px;
+}
+.serviceContent P{
+   
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+}
+.exContent p{
+width: 1320px;
+height: 32px;
+ font-weight: 500;
+    font-size: 16px;
+    line-height: 27px;
+    color: #1E1E1E;
+}
+.cardp{
+      border: 1px solid rgba(0, 0, 0, 0.316); 
+   border-radius: 10px;
+padding: 40px 30px;
+   width: 424px;
+   height: 189px;
+   margin: 50px 0;
+   background-color: #FFFFFF;
+   
+}
+p
+ /* Experience Part Done  */
