@@ -352,11 +352,15 @@ padding: 40px 30px;
        margin: 0 auto;
        margin-top: 10px;
 }
-.serviceContent P{
+.expContent P{
    
     font-weight: 400;
     font-size: 16px;
     line-height: 27px;
+}
+.expCard{
+    display: flex;
+    gap: 30px;
 }
 .exContent p{
 width: 1320px;
@@ -367,14 +371,197 @@ height: 32px;
     color: #1E1E1E;
 }
 .cardp{
-      border: 1px solid rgba(0, 0, 0, 0.316); 
+   
    border-radius: 10px;
-padding: 40px 30px;
-   width: 424px;
-   height: 189px;
+padding: 30px;
+   width: 428px;
+
    margin: 50px 0;
    background-color: #FFFFFF;
    
 }
-p
+.cardp h5{
+    width: 235px;
+    height: 20px;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 20px;
+}
+.skills p{
+   width: 1320px;
+height: 32px;
+ font-weight: 500;
+    font-size: 16px;
+    line-height: 27px;
+    color: #1E1E1E; 
+}
+
+.cardp .pera{
+    width: 224px;
+    height: 28px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    margin-top: 10px;
+}
+.cardp p{
+    width: 353px;
+    height: 54px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+   
+}
+.skillCard h5{
+    width: 167px;
+    height: 20px;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 20px;
+}
+.skillCard .pera{
+    width: 224px;
+    height: 28px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    margin-top: 10px;
+}
+.skillCard p{
+    width: 353px;
+    height: 54px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+   
+}
+.skillCard{
+  
+   border-radius: 10px;
+padding: 30px;
+   width: 428px;
+
+   margin: 50px 0;
+   background-color: #FFFFFF;
+   
+}
+.softwareSkills{
+    display: flex;
+    gap: 30px;
+}
+.exps p{
+width: 1320px;
+height: 32px;
+ font-weight: 500;
+    font-size: 16px;
+    line-height: 27px;
+    color: #1E1E1E;
+}
+.experience{
+     display: flex;
+    gap: 30px;
+}
+.experCard{
+    border-radius: 10px;
+padding: 30px;
+   width: 428px;
+
+   margin: 50px 0;
+   background-color: #FFFFFF;
+}
+.experCard h5{
+    width: 236px;
+    height: 20px;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 20px;
+}
+.experCard .pera{
+    width: 224px;
+    height: 28px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    margin-top: 10px;
+}
+
+
  /* Experience Part Done  */
+
+
+  /* portfolio Part Done  */
+ .portContent{
+    text-align: center;
+}
+
+.portContent P{
+   
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+}
+.portContent h4{
+    width: 598px;
+    height: 58px;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 57px;
+       text-align: center;
+       margin: 0 auto;
+       margin-top: 10px;
+}
+
+#portfolioPart{
+    padding: 50px;
+}
+.portImg{
+    display: flex;
+    gap: 24px;
+    margin-top: 50px;
+}
+
+.portimg{
+    display: flex;
+    gap: 24px;
+    margin-top: 50px;
+}
+ /* portfolio Part Done  */
+
+
+  /* Testimonial Part Done  */
+
+
+#testimonialPart{
+    padding: 50px;
+}
+
+ .testContent{
+    text-align: center;
+}
+.testContent P{
+   
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+}
+.testContent h4{
+    width: 598px;
+    height: 58px;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 57px;
+       text-align: center;
+       margin: 0 auto;
+       margin-top: 10px;
+}
+
+ /* Testimonial Part Done  */
+.testCard{
+   
+   border-radius: 10px;
+padding: 30px;
+   width: 33%;
+ margin: 50px 0;
+   background-color: #FFF5EF;
+   
+}
