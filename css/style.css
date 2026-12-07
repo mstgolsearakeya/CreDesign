@@ -555,13 +555,128 @@ padding: 30px;
        margin-top: 10px;
 }
 
- /* Testimonial Part Done  */
 .testCard{
-   
+
    border-radius: 10px;
 padding: 30px;
    width: 33%;
  margin: 50px 0;
-   background-color: #FFF5EF;
+   background-color: #fff5ef7e;
    
 }
+.testImg{
+    display: flex;
+    gap: 25px;
+}
+.testCards{
+    display: flex;
+    gap: 30px;
+}
+.testImg h5{
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 31px;
+}
+.testImg p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+}
+.testCard{
+      font-weight: 400;
+    font-size: 16px;
+    line-height: 27px; 
+}
+.testCard:hover{
+   background-color: #FFF5EF;
+    transition: all linear .4s;
+   
+}
+ /* Testimonial Part Done  */
+
+
+ /* Partner Part Done  */
+ #partnerCotent{
+    padding: 50px;
+}
+ .partnerCotent{
+    text-align: center;
+}
+.partnerCotent P{
+   
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+}
+.partnerCotent h4{
+    width: 598px;
+    height: 58px;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 57px;
+       text-align: center;
+       margin: 0 auto;
+       margin-top: 10px;
+}
+.partner{
+border:1px solid #ff6a008a;
+   border-radius: 10px;
+padding: 30px;
+   width: 16.5%;
+ margin: 50px 0;   
+}
+.partnerCards{
+    display: flex;
+    gap: 24px;
+}
+.partner img{
+margin-left: 28px;
+}
+  /* Partner Part Done  */
+
+    /* blog Part Done  */
+ #blogPart{
+    padding: 50px;
+}
+ .blogContent{
+    text-align: center;
+}
+.blogContent P{
+ 
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    margin: 0 auto;
+}
+.blogContent h4{
+    width: 598px;
+    height: 58px;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 57px;
+       text-align: center;
+       margin: 0 auto;
+       margin-top: 10px;
+}
+.blogcard{
+
+   border-radius: 10px;
+
+   width: 33%;
+ margin: 50px 0;
+  border: 1px solid #ff6a0044;
+   
+}
+.blogcard p{
+      font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    margin-left: 30px;
+}
+.blogcard h5{
+      font-weight: 500;
+    font-size: 24px;
+    line-height: 31px;
+    margin-left: 30px;
+}
+      /* blog Part Done  */
